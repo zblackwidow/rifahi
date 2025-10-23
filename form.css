@@ -1,28 +1,37 @@
 .form {
-    width: 340px;
-    height: 470px;
-    background: #e6e6e6;
-    border-radius: 8px;
-    box-shadow: 0 0 40px -10px #000;
-    /* margin: calc(50vh - 220px) auto; */
-    padding: 20px 30px;
-    max-width: calc(100vw - 40px);
+    /* **ELIMINADO:** width: 340px; y height: 470px; -> Ahora lo controla Tailwind */
+    /* **ELIMINADO:** margin: calc(50vh - 220px) auto; -> Ahora lo controla Tailwind */
+    
+    /* Mantenemos el estilo de fondo, pero el contenedor de Tailwind tiene el color blanco y sombra,
+       por lo que si quieres el fondo gris, debes añadir el gris a la columna en el HTML.
+       Dejamos el fondo en 'none' para que herede el fondo de la columna de Tailwind (bg-white) */
+    background: none; 
+    border-radius: 8px; /* Redundante, pero se mantiene */
+    /* box-shadow: 0 0 40px -10px #000; -> Mantenemos la sombra, pero la de la columna también aplica */
+    
+    /* max-width se mantiene para asegurar que se ajusta */
+    max-width: 100%; 
+    padding: 0; /* ELIMINAMOS el padding aquí para usar el p-6 del contenedor Tailwind */
     box-sizing: border-box;
     font-family: 'Montserrat', sans-serif;
-    position: relative
+    position: relative; /* Se mantiene por si se usa algún pseudoelemento */
 }
 
+/* 2. Estilo del Título H2 */
+/* NOTA: Tu H2 ya tiene estilos Tailwind que sobrescriben esto. Mantener solo el borde inferior. */
 form h2 {
     margin: 10px 0;
     padding-bottom: 10px;
-    width: 180px;
+    width: 100%; /* Aseguramos ancho completo si Tailwind no lo ajusta */
     color: #78788c;
-    border-bottom: 3px solid #78788c
+    border-bottom: 3px solid #78788c;
 }
 
+/* 3. Estilo de los Campos de Entrada (Input) */
 form input {
+    /* Los estilos de borde y padding ya están en Tailwind, esto asegura la línea de abajo */
     width: 100%;
-    padding: 10px;
+    padding: 10px 0; /* Padding vertical, eliminamos padding horizontal para no conflictuar */
     box-sizing: border-box;
     background: none;
     outline: none;
@@ -30,21 +39,27 @@ form input {
     border: 0;
     font-family: 'Montserrat', sans-serif;
     transition: all .3s;
-    border-bottom: 2px solid #bebed2
+    /* Mantenemos el borde inferior para el estilo original del formulario */
+    border-bottom: 2px solid #bebed2; 
 }
 
 form input:focus {
-    border-bottom: 2px solid #78788c
+    border-bottom: 2px solid #78788c;
 }
 
+/* 4. Pseudoelemento para la Etiqueta (p type="") */
 form p:before {
     content: attr(type);
     display: block;
     margin: 28px 0 0;
     font-size: 14px;
-    color: #5a5a5a
+    color: #5a5a5a;
 }
 
+/* 5. Estilo del Botón de Envío */
+/* NOTA: Ya tienes estilos Tailwind aplicados (bg-tertiary, hover:bg-yellow-600, etc.)
+   Este CSS está comentado porque es redundante y los estilos de Tailwind son más modernos. */
+/*
 form button {
     float: right;
     padding: 8px 12px;
@@ -61,21 +76,25 @@ form button:hover {
     background: #78788c;
     color: #fff
 }
+*/
 
+/* 6. Bloque de Contacto/Pie de Formulario (El que estaba absoluto) */
 form div {
-    content: 'Hi';
-    position: absolute;
-    bottom: 23px;
-    right: -22px;
+    /* **CAMBIO CLAVE:** Posición estática para fluir dentro de la columna */
+    position: static; 
+    
+    /* ELIMINADO: bottom: 23px; y right: -22px; */
+    
     background: #50505a;
     color: #fff;
-    width: 320px;
+    width: 100%; /* Ahora ocupa el ancho de su columna */
     padding: 16px 4px 16px 0;
     border-radius: 6px;
     font-size: 13px;
-    box-shadow: 10px 10px 40px -14px #000
+    box-shadow: 10px 10px 40px -14px #000;
+    margin-top: 15px; /* Separación de los elementos superiores */
 }
 
 form span {
-    margin: 0 5px 0 15px
+    margin: 0 5px 0 15px;
 }

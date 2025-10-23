@@ -2,263 +2,482 @@
 <html lang="es">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Estudio Rifahi - Arquitectura del paisaje</title>
-  <link rel="shortcut icon" href="imgs/favicon.ico" type="image/x-icon">
-  <link href='/style.css' rel='stylesheet'>
-  <link rel="stylesheet" href="form.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Estudio Rifahi - Arquitectura del paisaje</title>
+    <link rel="shortcut icon" href="imgs/favicon.ico" type="image/x-icon">
+    <link href='style.css' rel='stylesheet'>
+    <link rel="stylesheet" href="form.css">
 
+    <!-- Load Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#3b82f6',
+                        'secondary': '#10b981',
+                        'tertiary': '#f59e0b',
+                    }
+                }
+            }
+        }
+    </script>
 </head>
 
-<body>
-  <header>
-    <nav>
-      <a href="#carousel">
-        <img src="imgs/logo.png" alt="logo rihahi">
-      </a>
-      <ul>
-        <li>
-          <a href="#proyectos">QUE</a>
-        </li>
-        <li>
-          <a href="#about">QUIEN</a>
-        </li>
-        <li>
-          <a href="#servicios">COMO</a>
-        </li>
-        <li><a href="#finalizados">CUAL</a></li>
-        <li>
-          <a href="">DONDE</a>
-        </li>
-    </nav>
+<body class="max-w-10xl">
+    <header>
+        <nav>
+            <a href="#carousel">
+                <img src="imgs/logo.png" alt="logo rihahi">
+            </a>
+            <ul>
+                <li>
+                    <a href="#proyectos">QUE</a>
+                </li>
+                <li>
+                    <a href="#about">QUIEN</a>
+                </li>
+                <li>
+                    <a href="#servicios">COMO</a>
+                </li>
+                <li><a href="#finalizados">CUAL</a></li>
+                <li>
+                    <a href="">DONDE</a>
+                </li>
+            </ul>
+        </nav>
 
-    <div class="carousel-container" id="carousel">
-      <div class="carousel-slides">
-        <img src="imgs/Agapanthus africanus - Agapanto.jpg" alt="Agapanthus africanus - Agapanto - Paisajismo y Jardineria - Arquitectura del paisaje"
-          class="carousel-img active">
-        <img src="imgs/Verbena bonariensis.jpg" alt="Verbena bonariensis - Paisajismo y Jardineria - Arquitectura del paisaje"
-          class="carousel-img">
-        <img src="imgs/Gyptis tanacetifolia.jpg" alt="Paisajismo y Jardineria - Arquitectura del paisaje - Reserva natural Paititi"
-          class="carousel-img">
-        <img src="imgs/Flor naranja - Sierra de los Padres - Reserva natural paititi.jpg" alt="Paisajismo y Jardineria - Arquitectura del paisaje - Reserva natural Paititi"
-          class="carousel-img">
-          <img src="imgs/Amorpha fruticosa.jpg" alt="Amorpha fruticosa - Paisajismo y Jardineria - Arquitectura del paisaje - Delta - Tigre"
-          class="carousel-img">
-          <img src="imgs/Pittosporum tobira.jpg" alt="Pittosporum tobira - Pittosporum tobira nana - Arbusto - Paisajismo y Jardineria - Arquitectura del paisaje"
-          class="carousel-img">
-          <img src="imgs/Musgo verde.jpg" alt="Musgo - Verde musgo - Paisajismo y Jardineria - Arquitectura del paisaje - Reserva natural Paititi"
-          class="carousel-img">
-      </div>
-    </div>
+        <!-- HEADER CAROUSEL (NOT affected by the new interactive styles) -->
+        <div class="carousel-container" id="carousel">
+            <div class="carousel-slides">
+                <img src="imgs/Agapanthus africanus - Agapanto.jpg"
+                    alt="Agapanthus africanus - Agapanto - Paisajismo y Jardineria - Arquitectura del paisaje"
+                    class="carousel-img active">
+                <img src="imgs/Verbena bonariensis.jpg"
+                    alt="Verbena bonariensis - Paisajismo y Jardineria - Arquitectura del paisaje" class="carousel-img">
+                <img src="imgs/Gyptis tanacetifolia.jpg"
+                    alt="Paisajismo y Jardineria - Arquitectura del paisaje - Reserva natural Paititi"
+                    class="carousel-img">
+                <img src="imgs/Flor naranja - Sierra de los Padres - Reserva natural paititi.jpg"
+                    alt="Paisajismo y Jardineria - Arquitectura del paisaje - Reserva natural Paititi"
+                    class="carousel-img">
+                <img src="imgs/Amorpha fruticosa.jpg"
+                    alt="Amorpha fruticosa - Paisajismo y Jardineria - Arquitectura del paisaje - Delta - Tigre"
+                    class="carousel-img">
+                <img src="imgs/Pittosporum tobira.jpg"
+                    alt="Pittosporum tobira - Pittosporum tobira nana - Arbusto - Paisajismo y Jardineria - Arquitectura del paisaje"
+                    class="carousel-img">
+                <img src="imgs/Musgo verde.jpg"
+                    alt="Musgo - Verde musgo - Paisajismo y Jardineria - Arquitectura del paisaje - Reserva natural Paititi"
+                    class="carousel-img">
+            </div>
+        </div>
+    </header>
 
-    </div>
-  </header>
-  <main>
-    <section id="proyectos" class="box-proy">
-      <!-- <img src="imgs/20210602_170239.jpg" alt=""> -->
-      <h2>Qué</h2>
-      <div class="carousel-container car-proy">
-        <div class="carousel-slides">
-          <img src="imgs/Casa Coal - Praderas nativas.jpg" alt="Casa Coal - Praderas Nativas - Pastizal - Paisajismo y Jardineria - Arquitectura del paisaje"
-            class="carousel-img active">
-          <img src="imgs/Casa Coal - Praderas nativas 2.jpg" alt="Casa Coal - Praderas Nativas - Pastizal - Paisajismo y Jardineria - Arquitectura del paisaje"
-            class="carousel-img">
-          <img src="imgs/Casa Coal - Praderas nativas 3.jpg" alt="Casa Coal - Praderas Nativas - Pastizal - Paisajismo y Jardineria - Arquitectura del paisaje"
-            class="carousel-img">
-          <img src="imgs/Casa Coal - Pérgola de quebracho.jpg" alt="Pérgola quebracho - Paisajismo y Jardineria - Arquitectura del paisaje"
-            class="carousel-img">
-            <img src="imgs/Casa Coal - Pérgola de quebracho 2.jpg" alt="Pérgola quebracho - Paisajismo y Jardineria - Arquitectura del paisaje"
-            class="carousel-img">
-            <img src="imgs/Casa EUCA - Nivelación y Césped.jpg" alt="Grama bahiana - Césped - Nivelación de suelos - Paisajismo y Jardineria - Arquitectura del paisaje"
-            class="carousel-img">
-        </div><img src="imgs/CASA SF - Jazmin de leche.jpg" alt="Trachelospermum jazminoides - Plantación - Jazmin de leche- Paisajismo y Jardineria - Arquitectura del paisaje"
-        class="carousel-img">
-      </div>
-      <h4>Rifahi es un estudio que Planifica, Diseña y Construye Paisaje desde el primer boceto hasta el último detalle.
-        Desde hace más de diez años nos dedicamos a crear el futuro de un espacio para poder ser vivido al máximo por sus usuarios.
-        El primer paso siempre es la observación de los actores del paisaje, a los cuales tenemos un profundo respeto y para los cuels buscamos su reproducción y supervivencia.
-        Consideramos que nuestro mejor trabajo es el de brindar las oportunidades y el espacio para que la naturaleza pueda expresarse y reproducirse en su ciclo completo.
-      </h4>
-    </section>
-    <section id="about" class="box-about">
-      <h3>QUIEN</h3>
-      <div class="contenido-about">
-        <div class="sirio" style="min-height: 40vh; border: 1px solid pink; min-width: 33%;">
-            sirio
-        </div>
-        <div class="colaboradores" style="min-height: 40vh; border: 1px solid pink; min-width: 33%;">
-          <div class="colaboradores-boxes">
-            <div><p>Estudio Rifahi se gesta a partir del 2018 bajo la tutela y mentoría del mítico Carlos Thays IV. Los años de trabajo y amistad nos han enseñado y enriquecido ampliamente en el campo del diseño. Somos un Estudio jóven y con muchísima experiencia en planificación y diseño del paisaje municipal, urbanístico y en parques y jardines de gran escala. </p></div>
-            <div><img src="imgs/Carlos Thays y Sirio Rifahi.png" alt="Carlos Thays - Sirio Rifahi - Paisajismo - Arquitectura del paisaje"></div>
-          </div>
-        </div>
-        <div class="prensa" style="min-height: 40vh; border: 1px solid pink; min-width: 33%;"></div>
-      </div>
-    </section>
-    <section id="servicios" class="box-serv">
-      <h3>COMO</h3>
-      <div class="contenedor-servicios">
-        <div class="imgservicios">
-          <img src="imgs/00 CASA ZIG-ZAG - Haras 2.jpg" alt="Perovskia atriplicifolia - Salvia rusa - Paisajismo y jardineria - Arquitectura del paisaje">
-          <p>Realizamos visitas técnicas de relevamiento y planteo de ideas con los propietarios.</p>
-        </div>
-        <div class="imgservicios">
-          <img src="imgs/01 CASA ZIG-ZAG - Haras 2.jpg" alt="Perovskia atriplicifolia - Salvia rusa - Paisajismo y jardineria - Arquitectura del paisaje">
-          <p>Diseñamos la estructura que sostendrá el diseño del paisaje planteado.</p>
-        </div>
-        <div class="imgservicios">
-          <img src="imgs/02 CASA ZIG-ZAG - Haras 2.jpg" alt="Perovskia atriplicifolia - Salvia rusa - Paisajismo y jardineria - Arquitectura del paisaje">
-          <p>Dirigimos las plantaciones para que resulten idénticas a los planos ejecutivos.</p>
-        </div>
-        <div class="imgservicios">
-          <img src="imgs/03 CASA ZIG-ZAG - Haras 2.jpg" alt="Perovskia atriplicifolia - Salvia rusa - Paisajismo y jardineria - Arquitectura del paisaje">
-          <p>Realizamos la colocación de sustratos técnicos según sea necesario en cada caso, teniendo en cuenta los recursos disponibles.</p>
-        </div>
-        <div class="imgservicios">
-          <img src="imgs/04 CASA ZIG-ZAG - Haras 2.jpg" alt="Perovskia atriplicifolia - Salvia rusa - Paisajismo y jardineria - Arquitectura del paisaje">
-          <p>Realizamos la supervisión de las plantaciones para ajustar detalles y asegurar su buen funcionamiento.</p>
-        </div>
-      </div>
-    </section>
-    <section id="finalizados" class="box-final">
-      <h3>CUALES</h3>
-      <div class="contenedor-finales">
-        <div class="fade-presentation-container">
-          <div class="fade-slide active">
-              <img src="imgs/Cerro Calán-08.jpg" alt="Cerro Calán - Chile - Concurso Calán 2019">
-              <div class="fade-text">
-                  <h2>Santiago de Chile</h2>
-                  <h2>2020</h2>
-                  <p>Participación Concurso Paisaje para Cerro Calán.</p>
-              </div>
-          </div>
-          <div class="fade-slide">
-              <img src="imgs/NUMU - Chile.jpg" alt="Proyecto NUMU - Chile">
-              <div class="fade-text">
-                  <h2>Concurso NUMU</h2>
-                  <h2>2020</h2>
-                  <p>Participación Concurso Paisaje para Nuevo Museo de Santiago - Santiago de Chile.</p>
-              </div>
-          </div>
-          <div class="fade-slide">
-              <img src="imgs/20210602_170239.jpg" alt="Altos de ongamira - Estancia Las dos lunas">
-              <div class="fade-text">
-                  <h2>Las dos lunas - Hotel Boutique</h2>
-                  <h2>2021</h2>
-                  <p>Anteproyecto para Estancia/Hotel Boutique - Las dos Lunas.</p>
-              </div>
-          </div>
-          <div class="fade-slide">
-              <img src="imgs/Autocity - Córdoba.jpg" alt="Autocity Córdoba">
-              <div class="fade-text">
-                  <h2>Autocity</h2>
-                  <h2>2021-2022</h2>
-                  <p>Relevamiento + Anteproyecto para Autocity - Córdoba.</p>
-              </div>
-          </div>
-          <div class="fade-slide">
-            <img src="imgs/terralagos.jpg" alt="Terralagos - San Vicente">
-            <div class="fade-text">
-                <h2>Terralagos</h2>
-                <h2>2021</h2>
-                <p>Anteproyecto y Proyecto Ejecutivo - House Club</p>
-              </div>
+    <main>
+        <section id="proyectos" class="box-proy">
+            <!-- CAROUSEL IN QUE SECTION (NOT affected by the new interactive styles) -->
+            <h2>Qué</h2>
+            <div class="carousel-container car-proy">
+                <div class="carousel-slides">
+                    <img src="imgs/Casa Coal - Praderas nativas.jpg"
+                        alt="Casa Coal - Praderas Nativas - Pastizal - Paisajismo y Jardineria - Arquitectura del paisaje"
+                        class="carousel-img active">
+                    <img src="imgs/Casa Coal - Praderas nativas 2.jpg"
+                        alt="Casa Coal - Praderas Nativas - Pastizal - Paisajismo y Jardineria - Arquitectura del paisaje"
+                        class="carousel-img">
+                    <img src="imgs/Casa Coal - Praderas nativas 3.jpg"
+                        alt="Casa Coal - Praderas Nativas - Pastizal - Paisajismo y Jardineria - Arquitectura del paisaje"
+                        class="carousel-img">
+                    <img src="imgs/Casa Coal - Pérgola de quebracho.jpg"
+                        alt="Pérgola quebracho - Paisajismo y Jardineria - Arquitectura del paisaje"
+                        class="carousel-img">
+                    <img src="imgs/Casa Coal - Pérgola de quebracho 2.jpg"
+                        alt="Pérgola quebracho - Paisajismo y Jardineria - Arquitectura del paisaje"
+                        class="carousel-img">
+                    <img src="imgs/Casa EUCA - Nivelación y Césped.jpg"
+                        alt="Grama bahiana - Césped - Nivelación de suelos - Paisajismo y Jardineria - Arquitectura del paisaje"
+                        class="carousel-img">
+                </div><img src="imgs/CASA SF - Jazmin de leche.jpg"
+                    alt="Trachelospermum jazminoides - Plantación - Jazmin de leche- Paisajismo y Jardineria - Arquitectura del paisaje"
+                    class="carousel-img">
             </div>
-      </div>
-      <div class="fade-presentation-container">
-        <div class="fade-slide active">
-            <img src="imgs/mercedes tryout-04-03-04.jpg" alt="Fotomontajes representativos - Municipalidad de Mercedes">
-            <img src="imgs/mercedes tryout-5-05.jpg" alt="Fotomontajes representativos - Municipalidad de Mercedes">
-            <div class="fade-text">
-                <h2>Municipalidad de Mercedes 2018</h2>
-                <p>Diseño de Anteproyecto para Bvds urbanos, plazoletas y remates.</p>
-            </div>
-        </div>
-        <div class="fade-slide">
-            <img src="imgs/El terrón-06.jpg" alt="Planos de Anteproyecto - El Terrón - Mendiolaza - Córdoba">
-            <div class="fade-text">
-                <h2>El Terrón</h2>
-                <h2>2018-2022</h2>
-                <p>Diseño de Anteproyecto y Proyecto Ejecutivo + Dirección de obra.</p>
-            </div>
-        </div>
-        <div class="fade-slide">
-            <img src="imgs/Estrella Federal - Ramallo.jpg" alt="Planos de Anteproyecto - Estrella Federal - Ramallo - ">
-            <div class="fade-text">
-                <h2>Estrella Federal - Ramallo</h2>
-                <h2>2021</h2>
-                <p>Diseño de Anteproyecto y Proyecto Ejecutivo.</p>
-            </div>
-        </div>
-        <div class="fade-slide">
-            <img src="imgs/Distrito - Schujman - Yerba Buena - Tucuman-07.jpg" alt="Naturaleza">
-            <div class="fade-text">
-                <h2>Distrito - Yerba Buena - Tucuman</h2>
-                <h2>2019</h2>
-                <p>Anteproyecto urbanización + Lagunas de retardo.</p>
-            </div>
-        </div>
-        <div class="fade-slide">
-              <img src="imgs/Finca Pueyrredon.jpg" alt="Finca Pueyrredon">
-              <div class="fade-text">
-                  <h2>Finca Pueyrredon</h2>
-                  <h2>2021</h2>
-                  <p>Anteproyecto y replanteo para transplante de Phoenix canariensis.</p>
-              </div>
-          </div>
-       <div class="fade-slide">
-            <img src="imgs/Pasaje Finca Sarmiento.jpg" alt="Finca Sarmiento - Martinez - Paisajismo y Jardineria - Arquitectura del paisaje">
-            <div class="fade-text">
-            <h2>Finca Sarmiento</h2>
-            <h2>2021</h2>
-            <p>Anteproyecto y Proyecto ejecutivo - Pasaje Ingreso.</p>
-            </div>
-          </div>
-            <div class="fade-slide">
-            <img src="imgs/NUMA.jpg" alt="NUMA - Anteproyecto - Planificación y diseño del paisaje - Arquitectura del paisaje">
-            <div class="fade-text">
-                 <h2>NUMA</h2>
-                 <h2>2021</h2>
-                 <p>Anteproyecto Showroom.</p>
-               </div>
-          </div>
-          <div class="fade-slide">
-            <img src="imgs/Pride - canning 2021.jpg" alt="PRIDE - Canning - Anteproyecto Masterplan - Planificación y diseño del paisaje - Arquitectura del paisaje">
-            <div class="fade-text">
-                 <h2>PRIDE - CANNING</h2>
-                 <h2>2021</h2>
-                 <p>Anteproyecto Masterplan</p>
-               </div>
-          </div>
-    </div>
-      </div>
+            <p>
+                <strong>Rifahi</strong> es un <strong>Estudio de Arquitectura del Paisaje</strong>que <strong> Planifica, Diseña y Construye Jardines y Espacios
+                    Verdes</strong>
+                desde el primer boceto hasta el último detalle. Con más de una década de experiencia, nos dedicamos a
+                <strong> paisajes vivos y funcionales</strong> crear
+                que permitan a sus usuarios <strong>vivir el espacio al máximo.</strong>
 
-    </section>
-    <section id="contacto" class="box-cont">
-      <h3>DONDE</h3>
-      <div class="contenedor-contacto">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d105073.45340267327!2d-58.515698836072524!3d-34.615654769763886!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x21997a8befddb66d%3A0x3dfe9579453d9b89!2sEstudio%20Rifahi!5e0!3m2!1ses!2sar!4v1759790532038!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-        <form class="form">
-          <h2>CONTACTO</h2>
-          <p type="Nombre:"><input placeholder="Escriba su nombre aquí"></input></p>
-          <p type="Email:"><input placeholder="Dejanos tu mail de contacto"></input></p>
-          <p type="Mensaje:"><input placeholder="Dejanos tu mensaje aquí"></input></p>
-          <button>Enviar</button>
-          <div>
-            <span class="fa fa-phone"></span>1132190107
-            <span class="fa fa-envelope-o"></span> estudio.rifahi@gmail.com
-          </div>
-        </form>
-      </div>
+                Nuestra metodología se basa en un profundo <strong>respeto por la naturaleza.</strong> El primer paso en cada proyecto es la <strong> observación detallada del
+                    ecosistema</strong>
+                y los actores del paisaje. Buscamos la <strong>reproducción y supervivencia de la
+                    flora y fauna local</strong> , entendiendo que nuestro rol es <strong> brindar el espacio y las oportunidades</strong> para que la
+                naturaleza pueda expresarse y completar su ciclo de vida. Confíe en <strong>Rifahi</strong> para el <strong>diseño y construcción de su próximo proyecto de paisajismo
+                    sostenible</strong>.
+            </p>
+        </section>
 
-    </section>
-  </main>
-  <footer>
-    <p>created by</p>
-  </footer>
-  <script src="main.js"></script>
-  <script src="fadein.js"></script>
+        <!-- QUIEN SECTION - Contains the three-column interactive carousels -->
+        <section id="about" class="box-about py-16">
+            <h3>QUIEN</h3>
+            <!-- Main Container: Centered and responsive width -->
+            <div class="w-full">
+
+
+                <!-- Column Grid: 1 column on mobile (grid-cols-1), 3 columns on medium screens and up (md:grid-cols-3) -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
+
+                    <!-- ============================================= -->
+                    <!-- COLUMN 1: Three Image Carousels (Hover/Click) -->
+                    <!-- ============================================= -->
+                    <div class="bg-white p-6 rounded-xl column-card">
+                        <h2 class="text-xl font-bold text-primary mb-4 border-b pb-2">Quienes somos</h2>
+                        <div class="flex flex-col sm:flex-row gap-3">
+
+                            <!-- CAROUSEL 1 - Uses new interactive-carousel class -->
+                            <div class="w-full sm:w-1/3 interactive-carousel relative shadow-md"
+                                onclick="changeSlide(1, 1)">
+                                <div id="carousel-1" class="slides-container h-full w-full">
+                                    <img src="imgs/Casa Coal - Pérgola de quebracho 2.jpg" alt="Visual A1"
+                                        class="slide">
+                                    <img src="imgs/20240701_133238.jpg" alt="Visual A2"
+                                        class="slide">
+                                    <img src="imgs/IMG_20221231_083104_917.jpg" alt="Visual A3"
+                                        class="slide">
+                                </div>
+                            </div>
+
+                            <!-- CAROUSEL 2 - Uses new interactive-carousel class -->
+                            <div class="w-full sm:w-1/3 interactive-carousel relative shadow-md"
+                                onclick="changeSlide(2, 1)">
+                                <div id="carousel-2" class="slides-container h-full w-full">
+                                    <img src="imgs/IMG_20230315_085433_934.jpg" alt="Visual B1"
+                                        class="slide">
+                                    <img src="imgs/20241108_084050.jpg" alt="Visual B2"
+                                        class="slide">
+                                    <img src="imgs/20240827_123436.jpg" alt="Visual B3"
+                                        class="slide">
+                                </div>
+                            </div>
+
+                            <!-- CAROUSEL 3 - Uses new interactive-carousel class -->
+                            <div class="w-full sm:w-1/3 interactive-carousel relative shadow-md"
+                                onclick="changeSlide(3, 1)">
+                                <div id="carousel-3" class="slides-container h-full w-full">
+                                    <img src="imgs/20231006_115243.jpg" alt="Visual C1"
+                                        class="slide">
+                                    <img src="imgs/20231006_113331.jpg" alt="Visual C2"
+                                        class="slide">
+                                    <img src="imgs/20230907_163643.jpg" alt="Visual C3"
+                                        class="slide">
+                                </div>
+                            </div>
+                        </div>
+                        <p class="mt-4 text-sm text-gray-500">
+                            Director:
+                            Sirio Rifahi: Lic. Planificación y Diseño del Paisaje
+
+                        </p>
+                    </div>
+
+                    <!-- ============================================= -->
+                    <!-- COLUMN 2: Two Inner Columns (Text and Image)  -->
+                    <!-- ============================================= -->
+                    <div class="bg-white p-6 rounded-xl column-card">
+                        <h2 class="text-xl font-bold text-secondary mb-4 border-b pb-2">De donde venimos</h2>
+
+                        <!-- Inner Layout: 1 column on mobile, 2 columns on large screens -->
+                        <div class="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:gap-6">
+
+                            <!-- Inner Sub-Column 1: Random Text -->
+                            <div class="p-3 bg-green-50 rounded-lg shadow-inner border border-green-100">
+                                <p class="text-gray-700 text-sm font-medium mb-2 text-secondary">Inicios</p>
+                                <p class="text-gray-600 text-xs leading-relaxed">
+                                  Estudio Rifahi se gesta a partir del 2018 bajo la tutela y mentoría del mítico Carlos Thays IV. Los años de trabajo y amistad nos han enseñado y enriquecido ampliamente en el campo del diseño. Somos un Estudio jóven y con muchísima experiencia en planificación y diseño del paisaje municipal, urbanístico y en parques y jardines de gran escala.
+                                </p>
+                            </div>
+
+                            <!-- Inner Sub-Column 2: Random Image -->
+                            <div class="p-2 bg-white rounded-lg shadow-sm border border-gray-100 h-full overflow-hidden">
+                                <!-- Image now uses h-full to stretch vertically and object-cover to crop/fit -->
+                                <img src="imgs/Carlos Thays y Sirio Rifahi.png"
+                                    alt="Carlos Thays y Sirio Rifahi" class="w-full h-full object-cover">
+                            </div>
+                        </div>
+                        <p class="mt-4 text-sm text-gray-500">
+                            Participación como asociado para los proyectos urbanísticos, parques y plazas de: EL TERRÓN - NUMA - PRIDE - LAGOS DE SAN ELISEO - TERRALAGOS - PARQUE PÚBLICO VILLA ADELINA - PLAZA ALSINA
+                        </p>
+                    </div>
+
+                    <!-- ============================================= -->
+                    <!-- COLUMN 3: Just Text -->
+                    <!-- ============================================= -->
+                    <div class="bg-white p-6 rounded-xl column-card">
+                        <h2 class="text-xl font-bold text-tertiary mb-4 border-b pb-2">Hacia adónde vamos</h2>
+                        <div class="space-y-4 text-gray-700">
+                            <p class="font-semibold text-tertiary">Focus</p>
+                            <p class="text-sm leading-relaxed">
+Hacemos especial énfasis en la planificación y la dirección de obra para poder lograr resultados de detalle y calidad.
+Realizamos el diseño en respuesta a las condiciones prevalentes de cada uno de los sitios, esto significa que cada material utilizado, cada planta seleccionada, responda a las características inherentes del sitio, generando mejor adaptación y crecimiento mientras que el mantenimiento disminuye considerablemente.
+                            </p>
+                            <p class="font-semibold text-tertiary">Conclusion Note</p>
+                            <p class="text-sm leading-relaxed">
+Trabajamos aportando valor a los inmuebles de nuestros clientes, las obras de diversos estudios de arquitectura y proyectos de desarrollo inmobiliario.
+
+                            </p>
+                        </div>
+                    </div>
+
+                </div> <!-- End of Main Grid -->
+            </div> <!-- End of Main Container -->
+
+            <div class="column">
+                <p></p>
+            </div>
+            <!-- The closing </div> from the original nested structure was here, now removed as the structure is cleaned up -->
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section id="about" class="box-about py-16">
+
+            <h3>COMO</h3>
+            <div class="contenedor-servicios">
+                <div class="imgservicios">
+                    <img src="imgs/00 CASA ZIG-ZAG - Haras 2.jpg"
+                        alt="Perovskia atriplicifolia - Salvia rusa - Paisajismo y jardineria - Arquitectura del paisaje">
+                    <p>Realizamos visitas técnicas de relevamiento y planteo de ideas con los propietarios.</p>
+                </div>
+                <div class="imgservicios">
+                    <img src="imgs/01 CASA ZIG-ZAG - Haras 2.jpg"
+                        alt="Perovskia atriplicifolia - Salvia rusa - Paisajismo y jardineria - Arquitectura del paisaje">
+                    <p>Diseñamos la estructura que sostendrá el diseño del paisaje planteado.</p>
+                </div>
+                <div class="imgservicios">
+                    <img src="imgs/02 CASA ZIG-ZAG - Haras 2.jpg"
+                        alt="Perovskia atriplicifolia - Salvia rusa - Paisajismo y jardineria - Arquitectura del paisaje">
+                    <p>Dirigimos las plantaciones para que resulten idénticas a los planos ejecutivos.</p>
+                </div>
+                <div class="imgservicios">
+                    <img src="imgs/03 CASA ZIG-ZAG - Haras 2.jpg"
+                        alt="Perovskia atriplicifolia - Salvia rusa - Paisajismo y jardineria - Arquitectura del paisaje">
+                    <p>Realizamos la colocación de sustratos técnicos según sea necesario en cada caso, teniendo en
+                        cuenta los
+                        recursos disponibles.</p>
+                </div>
+                <div class="imgservicios">
+                    <img src="imgs/04 CASA ZIG-ZAG - Haras 2.jpg"
+                        alt="Perovskia atriplicifolia - Salvia rusa - Paisajismo y jardineria - Arquitectura del paisaje">
+                    <p>Realizamos la supervisión de las plantaciones para ajustar detalles y asegurar su buen
+                        funcionamiento.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FINISHED PROJECTS SECTION -->
+        <section id="finalizados" class="box-about py-16">
+            <h3>CUALES</h3>
+            <div class="contenedor-finales">
+                <div class="fade-presentation-container">
+                    <div class="fade-slide active">
+                        <img src="imgs/Cerro Calán-08.jpg" alt="Cerro Calán - Chile - Concurso Calán 2019">
+                        <div class="fade-text">
+                            <h2>Santiago de Chile</h2>
+                            <h2>2020</h2>
+                            <p>Participación Concurso Paisaje para Cerro Calán.</p>
+                        </div>
+                    </div>
+                    <div class="fade-slide">
+                        <img src="imgs/NUMU - Chile.jpg" alt="Proyecto NUMU - Chile">
+                        <div class="fade-text">
+                            <h2>Concurso NUMU</h2>
+                            <h2>2020</h2>
+                            <p>Participación Concurso Paisaje para Nuevo Museo de Santiago - Santiago de Chile.</p>
+                        </div>
+                    </div>
+                    <div class="fade-slide">
+                        <img src="imgs/20210602_170239.jpg" alt="Altos de ongamira - Estancia Las dos lunas">
+                        <div class="fade-text">
+                            <h2>Las dos lunas - Hotel Boutique</h2>
+                            <h2>2021</h2>
+                            <p>Anteproyecto para Estancia/Hotel Boutique - Las dos Lunas.</p>
+                        </div>
+                    </div>
+                    <div class="fade-slide">
+                        <img src="imgs/Autocity - Córdoba.jpg" alt="Autocity Córdoba">
+                        <div class="fade-text">
+                            <h2>Autocity</h2>
+                            <h2>2021-2022</h2>
+                            <p>Relevamiento + Anteproyecto para Autocity - Córdoba.</p>
+                        </div>
+                    </div>
+                    <div class="fade-slide">
+                        <img src="imgs/terralagos.jpg" alt="Terralagos - San Vicente">
+                        <div class="fade-text">
+                            <h2>Terralagos</h2>
+                            <h2>2021</h2>
+                            <p>Anteproyecto y Proyecto Ejecutivo - House Club</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="fade-presentation-container">
+                    <div class="fade-slide active">
+                        <img src="imgs/mercedes tryout-04-03-04.jpg"
+                            alt="Fotomontajes representativos - Municipalidad de Mercedes">
+                        <img src="imgs/mercedes tryout-5-05.jpg"
+                            alt="Fotomontajes representativos - Municipalidad de Mercedes">
+                        <div class="fade-text">
+                            <h2>Municipalidad de Mercedes 2018</h2>
+                            <p>Diseño de Anteproyecto para Bvds urbanos, plazoletas y remates.</p>
+                        </div>
+                    </div>
+                    <div class="fade-slide">
+                        <img src="imgs/El terrón-06.jpg" alt="Planos de Anteproyecto - El Terrón - Mendiolaza - Córdoba">
+                        <div class="fade-text">
+                            <h2>El Terrón</h2>
+                            <h2>2018-2022</h2>
+                            <p>Diseño de Anteproyecto y Proyecto Ejecutivo + Dirección de obra.</p>
+                        </div>
+                    </div>
+                    <div class="fade-slide">
+                        <img src="imgs/Estrella Federal - Ramallo.jpg"
+                            alt="Planos de Anteproyecto - Estrella Federal - Ramallo - ">
+                        <div class="fade-text">
+                            <h2>Estrella Federal - Ramallo</h2>
+                            <h2>2021</h2>
+                            <p>Diseño de Anteproyecto y Proyecto Ejecutivo.</p>
+                        </div>
+                    </div>
+                    <div class="fade-slide">
+                        <img src="imgs/Distrito - Schujman - Yerba Buena - Tucuman-07.jpg" alt="Naturaleza">
+                        <div class="fade-text">
+                            <h2>Distrito - Yerba Buena - Tucuman</h2>
+                            <h2>2019</h2>
+                            <p>Anteproyecto urbanización + Lagunas de retardo.</p>
+                        </div>
+                    </div>
+                    <div class="fade-slide">
+                        <img src="imgs/Finca Pueyrredon.jpg" alt="Finca Pueyrredon">
+                        <div class="fade-text">
+                            <h2>Finca Pueyrredon</h2>
+                            <h2>2021</h2>
+                            <p>Anteproyecto y replanteo para transplante de Phoenix canariensis.</p>
+                        </div>
+                    </div>
+                    <div class="fade-slide">
+                        <img src="imgs/Pasaje Finca Sarmiento.jpg"
+                            alt="Finca Sarmiento - Martinez - Paisajismo y Jardineria - Arquitectura del paisaje">
+                        <div class="fade-text">
+                            <h2>Finca Sarmiento</h2>
+                            <h2>2021</h2>
+                            <p>Anteproyecto y Proyecto ejecutivo - Pasaje Ingreso.</p>
+                        </div>
+                    </div>
+                    <div class="fade-slide">
+                        <img src="imgs/NUMA.jpg"
+                            alt="NUMA - Anteproyecto - Planificación y diseño del paisaje - Arquitectura del paisaje">
+                        <div class="fade-text">
+                            <h2>NUMA</h2>
+                            <h2>2021</h2>
+                            <p>Anteproyecto Showroom.</p>
+                        </div>
+                    </div>
+                    <div class="fade-slide">
+                        <img src="imgs/Pride - canning 2021.jpg"
+                            alt="PRIDE - Canning - Anteproyecto Masterplan - Planificación y diseño del paisaje - Arquitectura del paisaje">
+                        <div class="fade-text">
+                            <h2>PRIDE - CANNING</h2>
+                            <h2>2021</h2>
+                            <p>Anteproyecto Masterplan</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+        <section id="finalizados" class="box-about py-16">
+          <h3>DONDE</h3>
+          <!-- Main Container: Centered and responsive width -->
+          <div class="w-full">
+              <!-- Column Grid: 1 column on mobile (grid-cols-1), 3 columns on medium screens and up (md:grid-cols-3) -->
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
+
+                  <!-- COLUMN 1: Instagram Widget -->
+                  <div class="bg-white p-6 rounded-xl column-card column-height">
+                    <h2 class="text-xl font-bold text-primary mb-4 border-b pb-2">Síguenos en Instagram</h2>
+
+                    <div class="sirio h-80 min-h-full">
+                        <script src="https://elfsightcdn.com/platform.js" async></script>
+                        <div class="elfsight-app-6d2d5623-ca31-4259-8d9f-2a9073a81ab7" data-elfsight-app-lazy></div>
+                    </div>
+                </div>
+
+                  <!-- COLUMN 2: Google Map -->
+                  <div class="bg-white p-6 rounded-xl column-card column-height">
+                      <h2 class="text-xl font-bold text-secondary mb-4 border-b pb-2">Encuéntranos</h2>
+                      <!-- Responsive container for iframe (maintains aspect ratio, roughly 4:3) -->
+                      <div class="relative w-full overflow-hidden rounded-lg shadow-md" style="padding-top: 75%;">
+                          <iframe
+                              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d105073.45340267327!2d-58.515698836072524!3d-34.615654769763886!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x21997a8befddb66d%3A0x3dfe9579453d9b89!2sEstudio%20Rifahi!5e0!3m2!1ses!2sar!4v1759790532038!5m2!1ses!2sar"
+                              class="absolute top-0 left-0 w-full h-full border-0"
+                              allowfullscreen=""
+                              loading="lazy"
+                              referrerpolicy="no-referrer-when-downgrade">
+                          </iframe>
+                      </div>
+
+                      <p class="mt-4 text-sm text-gray-500">
+                          Trabajamos principalmente en el Gran Buenos Aires y en proyectos de gran escala en toda Argentina.
+                      </p>
+                  </div>
+
+                  <!-- COLUMN 3: Contact Form -->
+                  <div class="bg-white p-6 rounded-xl column-card column-height">
+                    <form class="form space-y-3">
+                        <h2 class="text-xl font-bold text-tertiary mb-4 border-b pb-2">Contáctanos</h2>
+
+                        <p type="Nombre:">
+                            <input placeholder="Escriba su nombre aquí" class="w-full border border-gray-300 rounded-lg p-2 focus:ring-tertiary focus:border-tertiary transition duration-150"></input>
+                        </p>
+
+                        <p type="Email:">
+                            <input placeholder="Dejanos tu mail de contacto" class="w-full border border-gray-300 rounded-lg p-2 focus:ring-tertiary focus:border-tertiary transition duration-150"></input>
+                        </p>
+
+                        <p type="Mensaje:">
+                            <input placeholder="Dejanos tu mensaje aquí" class="w-full border border-gray-300 rounded-lg p-2 focus:ring-tertiary focus:border-tertiary transition duration-150"></input>
+                        </p>
+
+                        <div class="pt-4 text-sm text-gray-600 space-y-6">
+                            <p class="flex items-center">
+                                <span class="fa fa-phone mr-2 text-primary"></span>
+                                1132190107
+                            </p>
+                            <p class="flex items-center">
+                                <span class="fa fa-envelope-o mr-2 text-primary"></span>
+                                estudio.rifahi@gmail.com
+                            </p>
+                        </div>
+
+                        <button class="w-full mt-4 bg-tertiary hover:bg-yellow-600 text-white font-bold py-3 px-4 rounded-lg transition duration-200 shadow-md">
+                            Enviar
+                        </button>
+                    </form>
+                  </div>
+
+              </div>
+          </div>
+        </section>
+    </main>
+    <footer>
+        <!-- iconos de redes y linkearlos -->
+        <p>created by</p>
+    </footer>
+    <script src="main.js"></script>
+    <script src="fadein.js"></script>
 </body>
 
 </html>
