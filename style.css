@@ -35,6 +35,9 @@ nav ul a {
 
 }
 
+h1 {
+    display: none;
+}
 /* CAROUSEL STYLES */
 .carousel-container {
     height: 100vh;
@@ -267,4 +270,64 @@ footer {
     color: aliceblue;
 }
 
-/* Add styles here */
+/* Evita que el nav fijo se superponga al contenido */
+body {
+    padding-top: 10vh;
+}
+
+/* Estilos para las tarjetas de columna usadas en index.html */
+.column-card {
+    background: #fff;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.06);
+    border-radius: 0.75rem;
+}
+
+/* Asegura altura mínima para que columnas queden pareadas visualmente */
+.column-height {
+    min-height: 20rem;
+}
+
+/* Estilos para los carruseles interactivos en la sección QUIEN */
+.interactive-carousel {
+    position: relative;
+    /* Usa un aspecto; 56.25% = 16:9, 80% era tu elección previa — ajustalo si querés */
+    padding-bottom: 56.25%;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 0.5rem;
+    cursor: pointer;
+}
+
+.interactive-carousel .slides-container {
+    position: absolute;
+    inset: 0; /* top:0; right:0; bottom:0; left:0; */
+    width: 100%;
+    height: 100%;
+}
+
+.interactive-carousel .slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity .5s ease-in-out;
+    z-index: 1;
+}
+
+.interactive-carousel .slide.active {
+    opacity: 1;
+    z-index: 2;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0,0,0,0);
+    border: 0;
+}

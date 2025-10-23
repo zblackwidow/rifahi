@@ -4,7 +4,54 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Estudio Rifahi - Arquitectura del paisaje</title>
+    <title>Estudio Rifahi — Paisajismo y arquitectura del paisaje en Nordelta y Zona Norte</title>
+    <meta name="description"
+        content="Estudio Rifahi: diseño y construcción de jardines en Nordelta, Pilar del Este, San Sebastian y barrios privados del norte. Especialistas en arquitectura del paisaje y paisajismo sostenible." />
+    <meta name="keywords"
+        content="paisajismo, arquitectura del paisaje, diseño de jardines, Nordelta, Pilar del Este, Almahue, San Sebastian, San Barbara, El Encuentro, Talar del Lago, Alba Nueva, Ayres del Pilar" />
+
+    <!-- LocalBusiness Schema -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Estudio Rifahi",
+  "image": "https://www.rifahi.com.ar/images/logo.png",
+  "url": "https://www.rifahi.com.ar",
+  "description": "Estudio Rifahi se especializa en el diseño y construcción de jardines en barrios privados de zona norte y Pilar, como Pilar del Este, Almahue, San Sebastián, San Bárbara, El Encuentro, Talar del Lago, Alba Nueva y Ayres del Pilar. Expertos en arquitectura del paisaje, con proyectos personalizados que combinan estética, funcionalidad y naturaleza.",
+  "telephone": "+54-11-31290107",
+  "email": "info@rifahi.com.ar",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Buenos Aires",
+    "addressRegion": "Buenos Aires",
+    "addressCountry": "AR"
+  },
+  "areaServed": [
+    { "@type": "Place", "name": "Pilar del Este" },
+    { "@type": "Place", "name": "Almahue" },
+    { "@type": "Place", "name": "San Sebastián" },
+    { "@type": "Place", "name": "San Bárbara" },
+    { "@type": "Place", "name": "El Encuentro" },
+    { "@type": "Place", "name": "Talar del Lago" },
+    { "@type": "Place", "name": "Alba Nueva" },
+    { "@type": "Place", "name": "Ayres del Pilar" }
+  ],
+  "serviceArea": {
+    "@type": "GeoCircle",
+    "geoMidpoint": {
+      "@type": "GeoCoordinates",
+      "latitude": "-34.406222",
+      "longitude": "-58.667499"
+    },
+    "geoRadius": "50000"
+  },
+  "openingHours": "Mo-Sa 09:00-18:00",
+  "priceRange": "$$"
+}
+</script>
+
+
     <link rel="shortcut icon" href="imgs/favicon.ico" type="image/x-icon">
     <link href='style.css' rel='stylesheet'>
     <link rel="stylesheet" href="form.css">
@@ -31,7 +78,7 @@
     <header>
         <nav>
             <a href="#carousel">
-                <img src="imgs/logo.png" alt="logo rihahi">
+                <img src="imgs/logo.png" alt="logo rihahi" loading="lazy">
             </a>
             <ul>
                 <li>
@@ -45,37 +92,48 @@
                 </li>
                 <li><a href="#finalizados">CUAL</a></li>
                 <li>
-                    <a href="">DONDE</a>
+                    <a href="#contacto">DONDE</a>
                 </li>
             </ul>
         </nav>
+        <!-- H1 para SEO (visible). Ajustar estilo según diseño si hace falta -->
+        <h1 style="text-align:center; font-size:1.25rem; margin-top:0.75rem;">Estudio Rifahi — Paisajismo y arquitectura
+            del paisaje en Buenos Aires</h1>
 
         <!-- HEADER CAROUSEL (NOT affected by the new interactive styles) -->
         <div class="carousel-container" id="carousel">
             <div class="carousel-slides">
                 <img src="imgs/Agapanthus africanus - Agapanto.jpg"
-                    alt="Agapanthus africanus - Agapanto - Paisajismo y Jardineria - Arquitectura del paisaje"
-                    class="carousel-img active">
+                    alt="Diseño de jardines con Agapanthus africanus en San Sebastian - Paisajismo en Zona Norte"
+                    class="carousel-img active" loading="lazy">
                 <img src="imgs/Verbena bonariensis.jpg"
-                    alt="Verbena bonariensis - Paisajismo y Jardineria - Arquitectura del paisaje" class="carousel-img">
+                    alt="Verbena bonariensis en jardín diseñado en Pilar del Este - Arquitectura del paisaje"
+                    class="carousel-img" loading="lazy">
                 <img src="imgs/Gyptis tanacetifolia.jpg"
-                    alt="Paisajismo y Jardineria - Arquitectura del paisaje - Reserva natural Paititi"
-                    class="carousel-img">
+                    alt="Paisajismo sustentable en Nordelta - Diseño de jardines naturales" class="carousel-img"
+                    loading="lazy">
                 <img src="imgs/Flor naranja - Sierra de los Padres - Reserva natural paititi.jpg"
                     alt="Paisajismo y Jardineria - Arquitectura del paisaje - Reserva natural Paititi"
-                    class="carousel-img">
+                    class="carousel-img" loading="lazy">
                 <img src="imgs/Amorpha fruticosa.jpg"
-                    alt="Amorpha fruticosa - Paisajismo y Jardineria - Arquitectura del paisaje - Delta - Tigre"
-                    class="carousel-img">
+                    alt="Amorpha fruticosa - Paisajismo y Jardineria - Arquitectura del paisaje - Delta - Tigre - Nordelta - Barrio puertos"
+                    class="carousel-img" loading="lazy">
                 <img src="imgs/Pittosporum tobira.jpg"
                     alt="Pittosporum tobira - Pittosporum tobira nana - Arbusto - Paisajismo y Jardineria - Arquitectura del paisaje"
-                    class="carousel-img">
+                    class="carousel-img" loading="lazy">
                 <img src="imgs/Musgo verde.jpg"
                     alt="Musgo - Verde musgo - Paisajismo y Jardineria - Arquitectura del paisaje - Reserva natural Paititi"
-                    class="carousel-img">
+                    class="carousel-img" loading="lazy">
             </div>
         </div>
     </header>
+
+    <!-- Después del header, antes del main -->
+    <div class="sr-only">
+        Estudio Rifahi realiza proyectos de paisajismo y diseño de jardines en los barrios más exclusivos de la zona
+        norte: Nordelta, Pilar del Este, Almahue, San Sebastian, San Barbara, El Encuentro, Talar del Lago, Alba Nueva y
+        Ayres del Pilar.
+    </div>
 
     <main>
         <section id="proyectos" class="box-proy">
@@ -84,11 +142,11 @@
             <div class="carousel-container car-proy">
                 <div class="carousel-slides">
                     <img src="imgs/Casa Coal - Praderas nativas.jpg"
-                        alt="Casa Coal - Praderas Nativas - Pastizal - Paisajismo y Jardineria - Arquitectura del paisaje"
-                        class="carousel-img active">
-                    <img src="imgs/Casa Coal - Praderas nativas 2.jpg"
-                        alt="Casa Coal - Praderas Nativas - Pastizal - Paisajismo y Jardineria - Arquitectura del paisaje"
-                        class="carousel-img">
+                        alt="Diseño de praderas nativas en Talar del Lago - Paisajismo sustentable"
+                        class="carousel-img active" loading="lazy">
+                    <img src="imgs/Casa Coal - Pérgola de quebracho.jpg"
+                        alt="Pérgola de quebracho en San Barbara - Diseño de espacios verdes" class="carousel-img"
+                        loading="lazy">
                     <img src="imgs/Casa Coal - Praderas nativas 3.jpg"
                         alt="Casa Coal - Praderas Nativas - Pastizal - Paisajismo y Jardineria - Arquitectura del paisaje"
                         class="carousel-img">
@@ -101,22 +159,27 @@
                     <img src="imgs/Casa EUCA - Nivelación y Césped.jpg"
                         alt="Grama bahiana - Césped - Nivelación de suelos - Paisajismo y Jardineria - Arquitectura del paisaje"
                         class="carousel-img">
-                </div><img src="imgs/CASA SF - Jazmin de leche.jpg"
-                    alt="Trachelospermum jazminoides - Plantación - Jazmin de leche- Paisajismo y Jardineria - Arquitectura del paisaje"
-                    class="carousel-img">
+                    <img src="imgs/CASA SF - Jazmin de leche.jpg"
+                        alt="Trachelospermum jazminoides - Plantación - Jazmin de leche- Paisajismo y Jardineria - Arquitectura del paisaje"
+                        class="carousel-img">
+                </div>
             </div>
             <p>
-                <strong>Rifahi</strong> es un <strong>Estudio de Arquitectura del Paisaje</strong>que <strong> Planifica, Diseña y Construye Jardines y Espacios
+                <strong>Rifahi</strong> es un <strong>Estudio de Arquitectura del Paisaje</strong>que <strong>
+                    Planifica, Diseña y Construye Jardines y Espacios
                     Verdes</strong>
                 desde el primer boceto hasta el último detalle. Con más de una década de experiencia, nos dedicamos a
                 <strong> paisajes vivos y funcionales</strong> crear
                 que permitan a sus usuarios <strong>vivir el espacio al máximo.</strong>
 
-                Nuestra metodología se basa en un profundo <strong>respeto por la naturaleza.</strong> El primer paso en cada proyecto es la <strong> observación detallada del
+                Nuestra metodología se basa en un profundo <strong>respeto por la naturaleza.</strong> El primer paso en
+                cada proyecto es la <strong> observación detallada del
                     ecosistema</strong>
                 y los actores del paisaje. Buscamos la <strong>reproducción y supervivencia de la
-                    flora y fauna local</strong> , entendiendo que nuestro rol es <strong> brindar el espacio y las oportunidades</strong> para que la
-                naturaleza pueda expresarse y completar su ciclo de vida. Confíe en <strong>Rifahi</strong> para el <strong>diseño y construcción de su próximo proyecto de paisajismo
+                    flora y fauna local</strong> , entendiendo que nuestro rol es <strong> brindar el espacio y las
+                    oportunidades</strong> para que la
+                naturaleza pueda expresarse y completar su ciclo de vida. Confíe en <strong>Rifahi</strong> para el
+                <strong>diseño y construcción de su próximo proyecto de paisajismo
                     sostenible</strong>.
             </p>
         </section>
@@ -144,10 +207,8 @@
                                 <div id="carousel-1" class="slides-container h-full w-full">
                                     <img src="imgs/Casa Coal - Pérgola de quebracho 2.jpg" alt="Visual A1"
                                         class="slide">
-                                    <img src="imgs/20240701_133238.jpg" alt="Visual A2"
-                                        class="slide">
-                                    <img src="imgs/IMG_20221231_083104_917.jpg" alt="Visual A3"
-                                        class="slide">
+                                    <img src="imgs/20240701_133238.jpg" alt="Visual A2" class="slide">
+                                    <img src="imgs/IMG_20221231_083104_917.jpg" alt="Visual A3" class="slide">
                                 </div>
                             </div>
 
@@ -155,12 +216,9 @@
                             <div class="w-full sm:w-1/3 interactive-carousel relative shadow-md"
                                 onclick="changeSlide(2, 1)">
                                 <div id="carousel-2" class="slides-container h-full w-full">
-                                    <img src="imgs/IMG_20230315_085433_934.jpg" alt="Visual B1"
-                                        class="slide">
-                                    <img src="imgs/20241108_084050.jpg" alt="Visual B2"
-                                        class="slide">
-                                    <img src="imgs/20240827_123436.jpg" alt="Visual B3"
-                                        class="slide">
+                                    <img src="imgs/IMG_20230315_085433_934.jpg" alt="Visual B1" class="slide">
+                                    <img src="imgs/20241108_084050.jpg" alt="Visual B2" class="slide">
+                                    <img src="imgs/20240827_123436.jpg" alt="Visual B3" class="slide">
                                 </div>
                             </div>
 
@@ -168,12 +226,9 @@
                             <div class="w-full sm:w-1/3 interactive-carousel relative shadow-md"
                                 onclick="changeSlide(3, 1)">
                                 <div id="carousel-3" class="slides-container h-full w-full">
-                                    <img src="imgs/20231006_115243.jpg" alt="Visual C1"
-                                        class="slide">
-                                    <img src="imgs/20231006_113331.jpg" alt="Visual C2"
-                                        class="slide">
-                                    <img src="imgs/20230907_163643.jpg" alt="Visual C3"
-                                        class="slide">
+                                    <img src="imgs/20231006_115243.jpg" alt="Visual C1" class="slide">
+                                    <img src="imgs/20231006_113331.jpg" alt="Visual C2" class="slide">
+                                    <img src="imgs/20230907_163643.jpg" alt="Visual C3" class="slide">
                                 </div>
                             </div>
                         </div>
@@ -197,19 +252,19 @@
                             <div class="p-3 bg-green-50 rounded-lg shadow-inner border border-green-100">
                                 <p class="text-gray-700 text-sm font-medium mb-2 text-secondary">Inicios</p>
                                 <p class="text-gray-600 text-xs leading-relaxed">
-                                  Estudio Rifahi se gesta a partir del 2018 bajo la tutela y mentoría del mítico Carlos Thays IV. Los años de trabajo y amistad nos han enseñado y enriquecido ampliamente en el campo del diseño. Somos un Estudio jóven y con muchísima experiencia en planificación y diseño del paisaje municipal, urbanístico y en parques y jardines de gran escala.
-                                </p>
-                            </div>
+                                    Estudio Rifahi se gesta a partir del 2018 bajo la tutela y mentoría del mítico
+                                    Carlos Thays IV. Los años de trabajo y amistad nos han enseñado y enriquecido
+                                    ampliamente en el campo del diseño. Somos un Estudio jóven y con muchísima
+                                    experiencia en planificación y diseño del paisaje municipal, urbanístico y en
 
-                            <!-- Inner Sub-Column 2: Random Image -->
-                            <div class="p-2 bg-white rounded-lg shadow-sm border border-gray-100 h-full overflow-hidden">
-                                <!-- Image now uses h-full to stretch vertically and object-cover to crop/fit -->
-                                <img src="imgs/Carlos Thays y Sirio Rifahi.png"
-                                    alt="Carlos Thays y Sirio Rifahi" class="w-full h-full object-cover">
+                                    <img src="imgs/Carlos Thays y Sirio Rifahi.png" alt="Carlos Thays y Sirio Rifahi"
+                                        class="w-full h-full object-cover">
                             </div>
                         </div>
                         <p class="mt-4 text-sm text-gray-500">
-                            Participación como asociado para los proyectos urbanísticos, parques y plazas de: EL TERRÓN - NUMA - PRIDE - LAGOS DE SAN ELISEO - TERRALAGOS - PARQUE PÚBLICO VILLA ADELINA - PLAZA ALSINA
+                            Participación como asociado para los proyectos urbanísticos, parques y plazas de: EL TERRÓN
+                            - NUMA - PRIDE - LAGOS DE SAN ELISEO - TERRALAGOS - PARQUE PÚBLICO VILLA ADELINA - PLAZA
+                            ALSINA
                         </p>
                     </div>
 
@@ -221,12 +276,17 @@
                         <div class="space-y-4 text-gray-700">
                             <p class="font-semibold text-tertiary">Focus</p>
                             <p class="text-sm leading-relaxed">
-Hacemos especial énfasis en la planificación y la dirección de obra para poder lograr resultados de detalle y calidad.
-Realizamos el diseño en respuesta a las condiciones prevalentes de cada uno de los sitios, esto significa que cada material utilizado, cada planta seleccionada, responda a las características inherentes del sitio, generando mejor adaptación y crecimiento mientras que el mantenimiento disminuye considerablemente.
+                                Hacemos especial énfasis en la planificación y la dirección de obra para poder lograr
+                                resultados de detalle y calidad.
+                                Realizamos el diseño en respuesta a las condiciones prevalentes de cada uno de los
+                                sitios, esto significa que cada material utilizado, cada planta seleccionada, responda a
+                                las características inherentes del sitio, generando mejor adaptación y crecimiento
+                                mientras que el mantenimiento disminuye considerablemente.
                             </p>
                             <p class="font-semibold text-tertiary">Conclusion Note</p>
                             <p class="text-sm leading-relaxed">
-Trabajamos aportando valor a los inmuebles de nuestros clientes, las obras de diversos estudios de arquitectura y proyectos de desarrollo inmobiliario.
+                                Trabajamos aportando valor a los inmuebles de nuestros clientes, las obras de diversos
+                                estudios de arquitectura y proyectos de desarrollo inmobiliario.
 
                             </p>
                         </div>
@@ -242,7 +302,7 @@ Trabajamos aportando valor a los inmuebles de nuestros clientes, las obras de di
         </section>
 
         <!-- SERVICES SECTION -->
-        <section id="about" class="box-about py-16">
+        <section id="servicios" class="box-about py-16">
 
             <h3>COMO</h3>
             <div class="contenedor-servicios">
@@ -327,149 +387,88 @@ Trabajamos aportando valor a los inmuebles de nuestros clientes, las obras de di
                     <div class="fade-slide active">
                         <img src="imgs/mercedes tryout-04-03-04.jpg"
                             alt="Fotomontajes representativos - Municipalidad de Mercedes">
-                        <img src="imgs/mercedes tryout-5-05.jpg"
-                            alt="Fotomontajes representativos - Municipalidad de Mercedes">
                         <div class="fade-text">
                             <h2>Municipalidad de Mercedes 2018</h2>
                             <p>Diseño de Anteproyecto para Bvds urbanos, plazoletas y remates.</p>
                         </div>
                     </div>
                     <div class="fade-slide">
-                        <img src="imgs/El terrón-06.jpg" alt="Planos de Anteproyecto - El Terrón - Mendiolaza - Córdoba">
+                        <img src="imgs/mercedes tryout-5-05.jpg"
+                            alt="Fotomontajes representativos - Municipalidad de Mercedes (variación)">
                         <div class="fade-text">
-                            <h2>El Terrón</h2>
-                            <h2>2018-2022</h2>
-                            <p>Diseño de Anteproyecto y Proyecto Ejecutivo + Dirección de obra.</p>
-                        </div>
-                    </div>
-                    <div class="fade-slide">
-                        <img src="imgs/Estrella Federal - Ramallo.jpg"
-                            alt="Planos de Anteproyecto - Estrella Federal - Ramallo - ">
-                        <div class="fade-text">
-                            <h2>Estrella Federal - Ramallo</h2>
-                            <h2>2021</h2>
-                            <p>Diseño de Anteproyecto y Proyecto Ejecutivo.</p>
-                        </div>
-                    </div>
-                    <div class="fade-slide">
-                        <img src="imgs/Distrito - Schujman - Yerba Buena - Tucuman-07.jpg" alt="Naturaleza">
-                        <div class="fade-text">
-                            <h2>Distrito - Yerba Buena - Tucuman</h2>
-                            <h2>2019</h2>
-                            <p>Anteproyecto urbanización + Lagunas de retardo.</p>
-                        </div>
-                    </div>
-                    <div class="fade-slide">
-                        <img src="imgs/Finca Pueyrredon.jpg" alt="Finca Pueyrredon">
-                        <div class="fade-text">
-                            <h2>Finca Pueyrredon</h2>
-                            <h2>2021</h2>
-                            <p>Anteproyecto y replanteo para transplante de Phoenix canariensis.</p>
-                        </div>
-                    </div>
-                    <div class="fade-slide">
-                        <img src="imgs/Pasaje Finca Sarmiento.jpg"
-                            alt="Finca Sarmiento - Martinez - Paisajismo y Jardineria - Arquitectura del paisaje">
-                        <div class="fade-text">
-                            <h2>Finca Sarmiento</h2>
-                            <h2>2021</h2>
-                            <p>Anteproyecto y Proyecto ejecutivo - Pasaje Ingreso.</p>
-                        </div>
-                    </div>
-                    <div class="fade-slide">
-                        <img src="imgs/NUMA.jpg"
-                            alt="NUMA - Anteproyecto - Planificación y diseño del paisaje - Arquitectura del paisaje">
-                        <div class="fade-text">
-                            <h2>NUMA</h2>
-                            <h2>2021</h2>
-                            <p>Anteproyecto Showroom.</p>
-                        </div>
-                    </div>
-                    <div class="fade-slide">
-                        <img src="imgs/Pride - canning 2021.jpg"
-                            alt="PRIDE - Canning - Anteproyecto Masterplan - Planificación y diseño del paisaje - Arquitectura del paisaje">
-                        <div class="fade-text">
-                            <h2>PRIDE - CANNING</h2>
-                            <h2>2021</h2>
-                            <p>Anteproyecto Masterplan</p>
+                            <h2>Municipalidad de Mercedes 2018</h2>
+                            <p>Diseño de Anteproyecto para Bvds urbanos, plazoletas y remates. (Galería)</p>
                         </div>
                     </div>
                 </div>
             </div>
 
         </section>
-        <section id="finalizados" class="box-about py-16">
-          <h3>DONDE</h3>
-          <!-- Main Container: Centered and responsive width -->
-          <div class="w-full">
-              <!-- Column Grid: 1 column on mobile (grid-cols-1), 3 columns on medium screens and up (md:grid-cols-3) -->
-              <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
-
-                  <!-- COLUMN 1: Instagram Widget -->
-                  <div class="bg-white p-6 rounded-xl column-card column-height">
-                    <h2 class="text-xl font-bold text-primary mb-4 border-b pb-2">Síguenos en Instagram</h2>
-
-                    <div class="sirio h-80 min-h-full">
-                        <script src="https://elfsightcdn.com/platform.js" async></script>
-                        <div class="elfsight-app-6d2d5623-ca31-4259-8d9f-2a9073a81ab7" data-elfsight-app-lazy></div>
-                    </div>
-                </div>
-
-                  <!-- COLUMN 2: Google Map -->
-                  <div class="bg-white p-6 rounded-xl column-card column-height">
-                      <h2 class="text-xl font-bold text-secondary mb-4 border-b pb-2">Encuéntranos</h2>
-                      <!-- Responsive container for iframe (maintains aspect ratio, roughly 4:3) -->
-                      <div class="relative w-full overflow-hidden rounded-lg shadow-md" style="padding-top: 75%;">
-                          <iframe
-                              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d105073.45340267327!2d-58.515698836072524!3d-34.615654769763886!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x21997a8befddb66d%3A0x3dfe9579453d9b89!2sEstudio%20Rifahi!5e0!3m2!1ses!2sar!4v1759790532038!5m2!1ses!2sar"
-                              class="absolute top-0 left-0 w-full h-full border-0"
-                              allowfullscreen=""
-                              loading="lazy"
-                              referrerpolicy="no-referrer-when-downgrade">
-                          </iframe>
-                      </div>
-
-                      <p class="mt-4 text-sm text-gray-500">
-                          Trabajamos principalmente en el Gran Buenos Aires y en proyectos de gran escala en toda Argentina.
-                      </p>
-                  </div>
-
-                  <!-- COLUMN 3: Contact Form -->
-                  <div class="bg-white p-6 rounded-xl column-card column-height">
-                    <form class="form space-y-3">
-                        <h2 class="text-xl font-bold text-tertiary mb-4 border-b pb-2">Contáctanos</h2>
-
-                        <p type="Nombre:">
-                            <input placeholder="Escriba su nombre aquí" class="w-full border border-gray-300 rounded-lg p-2 focus:ring-tertiary focus:border-tertiary transition duration-150"></input>
-                        </p>
-
-                        <p type="Email:">
-                            <input placeholder="Dejanos tu mail de contacto" class="w-full border border-gray-300 rounded-lg p-2 focus:ring-tertiary focus:border-tertiary transition duration-150"></input>
-                        </p>
-
-                        <p type="Mensaje:">
-                            <input placeholder="Dejanos tu mensaje aquí" class="w-full border border-gray-300 rounded-lg p-2 focus:ring-tertiary focus:border-tertiary transition duration-150"></input>
-                        </p>
-
-                        <div class="pt-4 text-sm text-gray-600 space-y-6">
-                            <p class="flex items-center">
-                                <span class="fa fa-phone mr-2 text-primary"></span>
-                                1132190107
-                            </p>
-                            <p class="flex items-center">
-                                <span class="fa fa-envelope-o mr-2 text-primary"></span>
-                                estudio.rifahi@gmail.com
-                            </p>
+        <section id="contacto" class="box-about py-16 px-8 ">
+            <h3>DONDE</h3>
+            <div class="w-full">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
+                    <div class="bg-white p-6 rounded-xl column-card column-height">
+                        <h2 class="text-xl font-bold text-primary mb-4 border-b pb-2">Síguenos en Instagram</h2>
+                        <div class="sirio h-80 min-h-full">
+                            <script src="https://elfsightcdn.com/platform.js" async></script>
+                            <div class="elfsight-app-6d2d5623-ca31-4259-8d9f-2a9073a81ab7" data-elfsight-app-lazy></div>
                         </div>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl column-card column-height">
+                        <h2 class="text-xl font-bold text-secondary mb-4 border-b pb-2">Encuéntranos</h2>
+                        <!-- Responsive container for iframe (maintains aspect ratio, roughly 4:3) -->
+                        <div class="relative w-full overflow-hidden rounded-lg shadow-md" style="padding-top: 75%;">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d105073.45340267327!2d-58.515698836072524!3d-34.615654769763886!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x21997a8befddb66d%3A0x3dfe9579453d9b89!2sEstudio%20Rifahi!5e0!3m2!1ses!2sar!4v1759790532038!5m2!1ses!2sar"
+                                class="absolute top-0 left-0 w-full h-full border-0" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                        <p class="mt-4 text-sm text-gray-500">
+                            Trabajamos principalmente en el Gran Buenos Aires y en proyectos de gran escala en toda
+                            Argentina.
+                        </p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl column-card column-height">
+                        <form class="form space-y-3">
+                            <h2 class="text-xl font-bold text-tertiary mb-4 border-b pb-2">Contáctanos</h2>
 
-                        <button class="w-full mt-4 bg-tertiary hover:bg-yellow-600 text-white font-bold py-3 px-4 rounded-lg transition duration-200 shadow-md">
-                            Enviar
-                        </button>
-                    </form>
-                  </div>
+                            <p type="Nombre:">
+                                <input type="text" name="nombre" placeholder="Escriba su nombre aquí"
+                                    class="w-full border border-gray-300 rounded-lg p-2 focus:ring-tertiary focus:border-tertiary transition duration-150" />
+                            </p>
 
-              </div>
-          </div>
+                            <p type="Email:">
+                                <input type="email" name="email" placeholder="Dejanos tu mail de contacto"
+                                    class="w-full border border-gray-300 rounded-lg p-2 focus:ring-tertiary focus:border-tertiary transition duration-150" />
+                            </p>
+
+                            <p type="Mensaje:">
+                                <textarea name="mensaje" placeholder="Dejanos tu mensaje aquí"
+                                    class="w-full border border-gray-300 rounded-lg p-2 focus:ring-tertiary focus:border-tertiary transition duration-150"
+                                    rows="4"></textarea>
+                            </p>
+
+                            <div class="pt-4 text-sm text-gray-600 space-y-6">
+                                <p class="flex items-center">
+                                    <span class="fa fa-phone mr-2 text-primary"></span>
+                                    1132190107
+                                </p>
+                                <p class="flex items-center">
+                                    <span class="fa fa-envelope-o mr-2 text-primary"></span>
+                                   info@rifahi.com.ar
+                                </p>
+                            </div>
+                            <button
+                                class="w-full mt-4 bg-tertiary hover:bg-yellow-600 text-white font-bold py-3 px-4 rounded-lg transition duration-200 shadow-md">
+                                Enviar
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
         </section>
     </main>
     <footer>
