@@ -1,4 +1,4 @@
-*{
+* {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
@@ -6,7 +6,7 @@
 }
 
 nav {
-    display:flex;
+    display: flex;
     flex-direction: row;
     justify-content: space-around;
     height: 10vh;
@@ -14,13 +14,15 @@ nav {
     position: fixed;
     width: 100vw;
     background-color: rgb(255, 255, 255);
-    box-shadow:  0 2px 8px rgba(0,0,0,0.487);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.487);
     z-index: 200;
-    top:0;
+    top: 0;
 }
+
 nav img {
     width: 150px;
 }
+
 nav ul {
     display: flex;
     list-style: none;
@@ -30,21 +32,23 @@ nav ul {
 nav ul a {
     text-decoration: none;
     color: black;
-    
+
 }
 
 /* CAROUSEL STYLES */
 .carousel-container {
-    height: 100vh; 
+    height: 100vh;
     width: 100%;
     position: relative;
     overflow: hidden;
     /* Empuja el carrusel hacia abajo para que no se solape con el nav fijo */
     /* margin-top: 10vh;  */
 }
-.car-proy{
-    height: 50vh;   
+
+.car-proy {
+    height: 50vh;
 }
+
 .carousel-slides {
     height: 100%;
     width: 100%;
@@ -57,78 +61,87 @@ nav ul a {
     left: 0;
     width: 100%;
     height: 100%;
-    object-fit: cover; 
+    object-fit: cover;
     opacity: 0;
-    transition: opacity 1s ease-in-out; /* Transición suave de 1 segundo */
+    transition: opacity 1s ease-in-out;
+    /* Transición suave de 1 segundo */
 }
 
 .carousel-img.active {
     opacity: 1;
 }
-.box-proy, .box-about,.box-serv, .box-final, .box-cont{
+
+/* .box-proy, .box-about,.box-serv, .box-final, .box-cont{
     border: 1px solid blue;
-}
+} */
+
+
 .box-proy {
     height: 100%;
+    margin: 5%;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-}   
+}
+
 .box-proy p {
     padding: 20px 10px;
 }
-.box-about{
-    /* margin: 10% 0; */
+
+.box-about {
     height: 100%;
 }
+
 .contenido-about {
     width: 100%;
-    height: 40vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 15px;
+    justify-items: center;
+    margin: 0 5%;
 }
-.sirio, .colaboradores, .prensa {
-    border: 1px solid green;
-    height: 100%;
-    width: 33%;
-}
-.colaboradores-boxes{
+
+
+.colaboradores-boxes {
     display: flex;
     flex-direction: row;
-    justify-content: space-around;  
+    justify-content: space-around;
     align-items: center;
 }
-.colaboradores-boxes div{
-width: 100%;
-height: 100%;
+
+.colaboradores-boxes div {
+    width: 100%;
+    height: 100%;
 }
+
 .colaboradores-boxes img {
     width: 100%;
     height: 40vh;
     object-fit: cover;
 }
 
-main h2,h3{
+main h2,
+h3 {
     text-align: center;
     margin: 20px 0;
     font-size: 3rem;
 }
 
 .contenedor-servicios {
-    width: 100%;
-    height: auto;
-    display: flex;
-    justify-content: space-between;
-    align-items: start;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 15px;
+    justify-items: center;
+    margin: 0 5%;
 }
-.imgservicios{
+
+/* .imgservicios{
     width: 18%;
     height: auto;
     padding: 0 10px;
-}
-.imgservicios img{
+} */
+.imgservicios img {
     width: 100%;
     height: 60vh;
     object-fit: cover;
@@ -146,12 +159,18 @@ main h2,h3{
 /* Estilos para el nuevo div de presentación con Fades */
 .fade-presentation-container {
     position: relative;
-    width: 45%; /* Ancho deseado para tu presentación */
-    max-width: 1200px; /* Ancho máximo */
-    height: 60vh; /* Altura del contenedor de la presentación */
-    margin: 40px auto; /* Centrar y dar espacio */
-    overflow: hidden; /* Oculta cualquier cosa que se salga */
-    border-radius: 8px; /* Bordes redondeados */
+    width: 45%;
+    /* Ancho deseado para tu presentación */
+    max-width: 1200px;
+    /* Ancho máximo */
+    height: 60vh;
+    /* Altura del contenedor de la presentación */
+    margin: 40px auto;
+    /* Centrar y dar espacio */
+    overflow: hidden;
+    /* Oculta cualquier cosa que se salga */
+    border-radius: 8px;
+    /* Bordes redondeados */
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
 }
 
@@ -161,38 +180,54 @@ main h2,h3{
     left: 0;
     width: 100%;
     height: 100%;
-    opacity: 0; /* Por defecto, todas las slides están ocultas */
-    transition: opacity 0.5s ease-in-out; /* Duración de la transición de fade */
-    display: flex; /* Para centrar el contenido (imagen y texto) */
-    align-items: center; /* Centrado vertical */
-    justify-content: center; /* Centrado horizontal */
-    flex-direction: column; /* Para apilar imagen y texto */
-    text-align: center; /* Centrar el texto */
-    background-color: #333; /* Fondo de fallback si la imagen no carga */
+    opacity: 0;
+    /* Por defecto, todas las slides están ocultas */
+    transition: opacity 0.5s ease-in-out;
+    /* Duración de la transición de fade */
+    display: flex;
+    /* Para centrar el contenido (imagen y texto) */
+    align-items: center;
+    /* Centrado vertical */
+    justify-content: center;
+    /* Centrado horizontal */
+    flex-direction: column;
+    /* Para apilar imagen y texto */
+    text-align: center;
+    /* Centrar el texto */
+    background-color: #333;
+    /* Fondo de fallback si la imagen no carga */
     color: #fff;
 }
 
 .fade-slide.active {
-    opacity: 1; /* La slide activa es visible */
+    opacity: 1;
+    /* La slide activa es visible */
 }
 
 .fade-slide img {
-    position: absolute; /* Para que ocupe todo el fondo */
+    position: absolute;
+    /* Para que ocupe todo el fondo */
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
-    object-fit: cover; /* Asegura que la imagen cubra todo el espacio */
-    z-index: 1; /* La imagen va detrás del texto */
+    object-fit: cover;
+    /* Asegura que la imagen cubra todo el espacio */
+    z-index: 1;
+    /* La imagen va detrás del texto */
 }
 
 .fade-text {
-    position: relative; /* Para que el texto esté sobre la imagen */
-    z-index: 2; /* Texto por encima de la imagen */
-    background-color: rgba(0, 0, 0, 0.5); /* Fondo semitransparente para legibilidad */
+    position: relative;
+    /* Para que el texto esté sobre la imagen */
+    z-index: 2;
+    /* Texto por encima de la imagen */
+    background-color: rgba(0, 0, 0, 0.5);
+    /* Fondo semitransparente para legibilidad */
     padding: 20px 40px;
     border-radius: 5px;
-    max-width: 70%; /* Limita el ancho del texto */
+    max-width: 70%;
+    /* Limita el ancho del texto */
 }
 
 .fade-text h2 {
@@ -205,12 +240,15 @@ main h2,h3{
     font-size: 1.2rem;
     line-height: 1.5;
 }
-.box-cont{
+
+.box-cont {
     width: 100%;
     display: flex;
     flex-direction: column;
     justify-content: space-around;
+    margin-bottom: 5%;
 }
+
 .contenedor-contacto {
     width: 100%;
     height: 100%;
@@ -218,11 +256,12 @@ main h2,h3{
     justify-content: space-around;
     align-items: center;
 }
-footer{
+
+footer {
     height: 10vh;
     background-color: gray;
     text-align: center;
     color: aliceblue;
 }
-/* Add styles here */
 
+/* Add styles here */
