@@ -33,3 +33,61 @@ document.addEventListener('DOMContentLoaded', () => {
         setInterval(nextImage, intervalTime);
     });
 });
+
+// Track the current index for each carousel
+let currentSlideIndices = {
+    'carousel-1': 0,
+    'carousel-2': 0,
+    'carousel-3': 0
+};
+
+/**
+ * Hides the current slide and shows the next slide for a given carousel.
+ * @param {string} carouselId - The ID of the carousel container ('carousel-1', etc.)
+ * @param {number} n - The direction to move (always 1 for next slide)
+ */
+function showSlide(carouselId, n) {
+    // Note: We target the inner slides-container for consistency
+    const slidesContainer = document.getElementById(carouselId);
+    if (!slidesContainer) return;
+
+    const slides = slidesContainer.querySelectorAll('.slide');
+    const totalSlides = slides.length;
+    let currentIdx = currentSlideIndices[carouselId];
+
+    // Calculate the new index (always moving forward)
+    let newIdx = currentIdx + 1;
+    if (newIdx >= totalSlides) {
+        newIdx = 0; // Wrap around to the start
+    }
+
+    // Remove 'active' class from current slide
+    if (slides[currentIdx]) {
+        slides[currentIdx].classList.remove('active');
+    }
+
+    // Add 'active' class to the new slide
+    if (slides[newIdx]) {
+        slides[newIdx].classList.add('active');
+    }
+
+    // Update the index tracker
+    currentSlideIndices[carouselId] = newIdx;
+}
+
+/**
+ * Utility function to call showSlide using the carousel number.
+ * @param {number} carouselNum - The number of the carousel (1, 2, or 3)
+ * @param {number} n - The direction to move (always 1 for next slide)
+ */
+function changeSlide(carouselNum, n) {
+    showSlide(`carousel-${carouselNum}`, 1);
+}
+
+// Initialize all carousels on page load
+document.addEventListener('DOMContentLoaded', () => {
+    // Display the initial slide (index 0) for all carousels in the QUIEN section
+    showSlide('carousel-1', 0);
+    showSlide('carousel-2', 0);
+    showSlide('carousel-3', 0);
+});

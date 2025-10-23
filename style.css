@@ -65,10 +65,9 @@ nav ul a {
 .carousel-img.active {
     opacity: 1;
 }
-.box-proy, .box-about,.box-serv, .box-final, .box-cont{
-    border: 1px solid blue;
-}
+
 .box-proy {
+    padding: 5% 0;
     height: 100%;
     display: flex;
     flex-direction: column;
@@ -77,6 +76,8 @@ nav ul a {
 }   
 .box-proy p {
     padding: 20px 10px;
+    width: 100%;
+    line-height: 1.6;
 }
 .box-about{
     /* margin: 10% 0; */
@@ -84,15 +85,19 @@ nav ul a {
 }
 .contenido-about {
     width: 100%;
-    height: 40vh;
+    height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
+    gap: 20px;
 }
-.sirio, .colaboradores, .prensa {
-    border: 1px solid green;
-    height: 100%;
+ .column {
     width: 33%;
+    height: 450%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
 .colaboradores-boxes{
     display: flex;
@@ -224,5 +229,104 @@ footer{
     text-align: center;
     color: aliceblue;
 }
-/* Add styles here */
 
+.fade-carousel {
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    overflow: hidden;
+}
+
+.fade-carousel img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1.5s ease-in-out;
+}
+
+.fade-carousel img.active {
+    opacity: 1;
+}
+
+.prensa, .colaboradores-boxes {
+    padding: 20px;
+    text-align: left;
+}
+
+.prensa p, .colaboradores-boxes p {
+    line-height: 1.6;
+}
+k
+
+/* Custom styles for the grid separation */
+.column-card {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.03);
+}
+
+/* === Carousel Specific Styles (ONLY for the three interactive carousels in QUIEN section) === */
+
+/* Use the new class to isolate styling */
+.interactive-carousel {
+    padding-bottom: 80%;
+    /* 16 / 9 * 100% = 177.777% */
+    position: relative;
+    overflow: hidden;
+    /* Crucial for carousel slides */
+    cursor: pointer;
+    /* Indicates clickability */
+}
+
+/* Overlay for Hover Effect (showing next slide is available) */
+.interactive-carousel::after {
+    /* Starts transparent */
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(60, 110, 180, 0.0);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.25rem;
+    font-weight: bold;
+    opacity: 0;
+    transition: opacity 0.3s, background-color 0.3s;
+    z-index: 5;
+    /* Above slides */
+    pointer-events: none;
+    /* Important: Allows the click event to register on the parent div */
+}
+
+/* State when hovering */
+.interactive-carousel:hover::after {
+    background-color: rgba(60, 110, 180, 0.2);
+    /* Faint blue overlay on hover */
+    opacity: 1;
+}
+
+/* Slide styling for smooth transitions - scoped to the interactive carousels */
+.interactive-carousel .slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    /* Default hidden */
+    transition: opacity 0.5s ease-in-out;
+    z-index: 1;
+}
+
+.interactive-carousel .slide.active {
+    opacity: 1;
+    /* Active slide visible */
+    z-index: 2;
+}
